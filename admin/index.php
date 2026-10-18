@@ -69,7 +69,7 @@ require_admin();
         </li>
         
         <li>
-            <a href="<?= BASE_URL . 'admin/lesson_sections' ?>">
+            <a href="<?= BASE_URL . 'admin/lessons_sections' ?>">
                 Lesson Sections
             </a>
         </li>

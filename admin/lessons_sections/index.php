@@ -81,7 +81,7 @@ $sectionTypeLabels = [
     </p>
 
     <p>
-        <a href="<?= BASE_URL . 'admin/lesson_sections/create.php' ?>">
+        <a href="<?= BASE_URL . 'admin/lessons_sections/create.php' ?>">
             + Add Lesson Section
         </a>
     </p>
@@ -156,7 +156,7 @@ $sectionTypeLabels = [
                         <td>
 
                             <a
-                                href="<?= BASE_URL . 'admin/lesson_sections/edit.php?id=' . e($section['id']) ?>"
+                                href="<?= BASE_URL . 'admin/lessons_sections/edit.php?id=' . e($section['id']) ?>"
                             >
                                 Edit
                             </a>
@@ -165,7 +165,7 @@ $sectionTypeLabels = [
 
                             <form
                                 method="POST"
-                                action="<?= BASE_URL . 'admin/lesson_sections/delete.php' ?>"
+                                action="<?= BASE_URL . 'admin/lessons_sections/delete.php' ?>"
                                 style="display: inline;"
                                 onsubmit="return confirm('Are you sure you want to delete this lesson section?');"
                             >
