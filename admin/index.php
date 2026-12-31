@@ -27,7 +27,7 @@ require_admin();
 
     <link
         rel="stylesheet"
-        href="<?= BASE_URL . 'assets/css/style.css' ?>"
+        href="<?= BASE_URL . 'assets/css/style.css'?>"
 
 </head>
 
@@ -75,7 +75,7 @@ require_admin();
         </li>
 
         <li>
-            <a href=" <?= BASE_URL . 'admin/questions'?>">
+            <a href="<?= BASE_URL . 'admin/questions'?>">
                 Questions
             </a>
         </li>
